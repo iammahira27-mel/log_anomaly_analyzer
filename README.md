@@ -44,7 +44,7 @@ python -m pytest
 python compare_models.py
 ```
 
-## Why DBSCAN? Results on synthetic logs with known faults
+## Results on synthetic logs with known faults
 Average of 20 runs per case (`compare_models.py`):
 
 | Case | DBSCAN F1 / false alarms | Isolation Forest F1 / false alarms | Simple rule F1 / false alarms |
@@ -64,4 +64,4 @@ learns normal from the data instead of needing hand-set limits for every system.
 - Evaluated only on synthetic logs, not real production logs.
 - Up to 8,000 service-minutes (about 5.5 days of 5 services) per file.
 - Normal is judged from the uploaded file itself, so a file that is mostly faulty will confuse it.
-- The AI report gives probable causes from log evidence, not proof. The LLM path needs a valid Groq key and was not tested with a live key here.
+
