@@ -25,24 +25,14 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Groq API key (free)
-Create a key at https://console.groq.com. Then use one of these:
-- Copy `.streamlit/secrets.toml.example` to `.streamlit/secrets.toml` and paste the key. This file is git-ignored.
-- Or set the `GROQ_API_KEY` environment variable.
-- Or paste it in the app sidebar (kept only for that session).
+## LLM Integration for Incidents Report Generation
+Create a key at https://console.groq.com, and set the `GROQ_API_KEY` environment variable.
 
-Never commit your key. Without a key the app still works with the template report.
-Model names change over time; if Groq reports an unknown model, edit the Model box in the sidebar.
 
 ## Log format
 CSV with columns `timestamp, service, status_code, response_time_ms, message`.
 Try the built-in sample, or run `python sample_logs.py` to create `sample_logs.csv`.
 
-## Tests and model comparison
-```bash
-python -m pytest
-python compare_models.py
-```
 
 ## Results on synthetic logs with known faults
 Average of 20 runs per case (`compare_models.py`):
