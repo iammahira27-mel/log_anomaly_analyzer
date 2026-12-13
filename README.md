@@ -25,6 +25,8 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
+After running, open the URL shown in the terminal (usually http://localhost:8501).
+
 ## LLM Integration for Incidents Report Generation
 Create a key at https://console.groq.com, and set the `GROQ_API_KEY` environment variable.
 
